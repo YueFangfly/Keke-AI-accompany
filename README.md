@@ -96,7 +96,7 @@
 
 3. **Signing & Capabilities**：
    - Team 选你自己的 Apple ID
-   - 如果 Bundle Identifier `com.moon.keke` 冲突，改成任意唯一的，比如 `com.yourname.keke`
+   - 如果 Bundle Identifier `com.kekeai.companion` 冲突，改成任意唯一的，比如 `com.yourname.keke`
 
 4. 顶部设备选你的 iPhone，按 **Cmd+R** 运行
 

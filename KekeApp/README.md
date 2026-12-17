@@ -21,7 +21,7 @@
 1. 用 Xcode 打开 `KekeApp/KekeApp.xcodeproj`
 2. 左边点蓝色的项目图标 → TARGETS 选 **Keke** → **Signing & Capabilities**：
    - **Team** 选你自己的 Apple ID（没有的话点 Add an Account 登录）
-   - 如果 Bundle Identifier `com.moon.keke` 报冲突，改成任何唯一的，比如 `com.yourname.keke`
+   - 如果 Bundle Identifier `com.kekeai.companion` 报冲突，改成任何唯一的，比如 `com.yourname.keke`
 3. 顶部设备选择你的 iPhone，按 **Cmd+R** 运行
 4. 第一次运行 iPhone 会提示"未受信任的开发者"：去 iPhone 的 **设置 → 通用 → VPN与设备管理**，信任你的开发者证书，再运行一次
 5. 打开 App：
